@@ -17,6 +17,14 @@
   2. Member types in an email address for the nonmember they wish to invite. 
   3. Member sends the invitation by email, which sends a link to join Members Only to the given email address. 
 
+* Member's invited nonmember accepts their invitation to join Members Only
+  1. Member gets a notification that their invited nonmember has joined Members Only 
+  2. Member gets another notification stating that their points have been incremented. 
+  3. Members get an option to follow them immediately or not. 
+
+* Member's invited nonmember accepts their invitation to join Members Only
+  1. Member gets a notification that their invited nonmember has refused to join Members Only 
+  2. Member gets another notification stating that their points have been decremented. 
 
 </details>
 

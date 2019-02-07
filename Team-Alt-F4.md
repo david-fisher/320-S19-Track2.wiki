@@ -9,9 +9,25 @@
 
 # User Stories 
 
-#### Member
-#### Idol
-#### Admin
+<details>
+<summary><b>Member</b></summary>
+
+* Story here
+  1. Sub story here
+
+</details>
+
+<details>
+<summary><b>Idol</b></summary>
+
+* Story here
+  1. Sub story here
+
+</details>
+
+<details>
+<summary><b>Admin</b></summary>
+
 * Admin logs in. 
   1. Admin goes to login page
   2. Admin enters credentials (Email/Password?)
@@ -42,3 +58,4 @@
   2. The Admin clicks on an admin only drop down on the post
   3. The Admin click flag/ban/remove
   4. The server marks the image as banned (does it still appear in the original posters feed?)
+</details>

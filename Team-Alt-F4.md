@@ -1,14 +1,44 @@
 # Team Details 
-Team Leader - Aashish Kumar (aashishkumar@umass.edu)
-Integration Liaison - Phat Tu (Kevin) (ptu@umass.edu)
-Customer Liaison - Zach Polwrek (zpolwrek@umass.edu)
-Secretary - Jack Mei (zhuofengmei@umass.edu)
 
-Github IDs
-Aashish Kumar - aashish7k5
-Zach Polwrek - zPolwrek
-Phat Tu (Kevin) - kevTu
-Jack Mei - jm48
-
+| Position            | Name           | Email                  | Github ID  |
+| ------------------- | -------------- | ---------------------- | ---------- |
+| Team Leader         | Aashish Kumar  | aashishkumar@umass.edu | aashish7k5 |
+| Integration Liaison | Phat Tu (Kevin)| ptu@umass.edu          | kevTu      |
+| Customer Liaison    | Zach Polwrek   | zpolwrek@umass.edu     | zPolwrek   |
+| Secretary           | Jack Mei       | zhuofengmei@umass.edu  | jm48       |
 
 # User Stories 
+
+#### Member
+#### Idol
+#### Admin
+* Admin logs in. 
+  1. Admin goes to login page
+  2. Admin enters credentials (Email/Password?)
+  3. The server verifies the credentials/flags them as an Admin account
+  4. The server redirects the Admin to the Admin member page (Modified member page?)
+
+* Admin adds a filter.
+  1. Admin finds an image to change
+  2. Admin clicks on the edit button (same as original poster)
+  3. Admin edits and saves the photo
+  4. The server saves the new photo and marks it as Admin edited (So the original photo can be shown to the original poster)
+
+* Admin removes a filter.
+  1. Admin finds an image to change
+  2. Admin clicks on the edit button (same as original poster)
+  3. Admin selects remove filter and saves the photo
+  4. The server saves the new photo and marks it as admin edited (So the original photo can be shown to the original poster)
+
+* Admin removes a member.
+  1. Admin finds a member violating the TOS (Member flagged by server?
+  2. Admin selects their profile 
+  3. Admin clicks on an admin only drop down
+  4. Admin selects remove account
+  5. The server flags the user as removed
+
+* Admin flags a bad or inappropriate photo.
+  1. The Admin finds a post against the TOS (or… Report system, automated flag system with human verification)
+  2. The Admin clicks on an admin only drop down on the post
+  3. The Admin click flag/ban/remove
+  4. The server marks the image as banned (does it still appear in the original posters feed?)

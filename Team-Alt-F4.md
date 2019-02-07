@@ -24,7 +24,11 @@
 
 * Member's invited nonmember accepts their invitation to join Members Only
   1. Member gets a notification that their invited nonmember has refused to join Members Only 
-  2. Member gets another notification stating that their points have been decremented. 
+  2. Member gets another notification stating that their points have been decremented.
+
+* Member use photo filters
+  1. Member presented with various filter options (e.g black & white, warm, gray-scaled, etc.);
+  2. Member asked to apply chosen filter option.
 
 </details>
 

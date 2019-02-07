@@ -12,6 +12,10 @@
 <details>
 <summary><b>Member</b></summary>
 
+* Member logs into account
+  1. Member asked to enter valid username and password.
+  2. Member clicks "Log in" button to enter account.
+
 * Member invites nonmember
   1. Logged-in member goes to Invite section (clicks on a top bar section)
   2. Member types in an email address for the nonmember they wish to invite. 

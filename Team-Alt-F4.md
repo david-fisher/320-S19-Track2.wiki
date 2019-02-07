@@ -12,8 +12,11 @@
 <details>
 <summary><b>Member</b></summary>
 
-* Story here
-  1. Sub story here
+* Member invites nonmember
+  1. Logged-in member goes to Invite section (clicks on a top bar section)
+  2. Member types in an email address for the nonmember they wish to invite. 
+  3. Member sends the invitation by email, which sends a link to join Members Only to the given email address. 
+
 
 </details>
 

@@ -78,3 +78,31 @@
   3. The Admin click flag/ban/remove
   4. The server marks the image as banned (does it still appear in the original posters feed?)
 </details>
+
+## Requirement Ideas
+<details>
+<summary>
+Click to expand
+</summary>
+
+* Front-end
+  * Bootstrap -> CSS
+  * AngularJS
+  * ReactJS
+  * JS
+* Back-end
+  * Node.js
+  * PHP
+* Web hosting?
+* Database
+  * mySQL
+  * mongoDB
+* Payment Processing
+  * Stripe
+    * (+) Reoccurring payments
+    * (+) Test payments
+    * (-) $0.30 base charge (but offers other pricing models, need to check) 
+* Image Processing
+
+</details>   
+ 

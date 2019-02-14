@@ -8,6 +8,8 @@
 | Customer Liaison               | William Hammond | wkhammond       |
 | The Most Important Team Member | Mina Bruso      | minaalexendra96 |
 
+# Glossary
+
 | Term| Definition|
 | ------------- | ------------- |
 | Home Page  | The index page of Members Only where the most recent members' activity is displayed.|

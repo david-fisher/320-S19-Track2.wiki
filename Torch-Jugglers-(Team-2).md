@@ -19,11 +19,3 @@
 **The Most Important Team Member:** Mina Bruso
 * UMass Email: minabruso@umass.edu
 * GitHub ID: minaalexendra96
-
-
-# Glossary
-| Term | Definition|
-| ------------- | ------------- |
-| Home Page  | The index view of Members Only where the most recent members' activity is displayed.|
-| Registration Page  | The first view a potential member sees after clicking an invitation link.|
-| Payment Page | The second view following the registration page where a potential member adds payment information. |

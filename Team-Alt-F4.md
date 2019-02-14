@@ -39,7 +39,10 @@
 <details>
 <summary><b>Idol</b></summary>
 
-* Story here
+* Idol joins via invitation from owner.
+  1. Sub story here
+
+* Idol invites a nonmember.
   1. Sub story here
 
 </details>

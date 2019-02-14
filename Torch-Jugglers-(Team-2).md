@@ -2,6 +2,7 @@
 
 | Position                       | Name            | Github ID       |
 | ------------------------------ | --------------- | --------------- |
+| Team Manager                   | Katie Caruso    | katiecaruso     |
 | Team Leader                    | Steven Omeis    | Steveo539       |
 | Secretary                      | Janja Kovacevic | janjakovacevic  |
 | Integration Liaison            | Jackson Weber   | JacksonWeber    |

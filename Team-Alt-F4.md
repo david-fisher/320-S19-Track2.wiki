@@ -34,8 +34,8 @@
 * Member use photo filters
   1. Member presented with various filter options (e.g black & white, warm, gray-scaled, etc.);
   2. Member asked to apply or cancel chosen filter option.
-     a. If canceled, member prompted again to choose another filter option.
-     b. If applied, member clicks "Apply" button.
+     * If canceled, member prompted again to choose another filter option.
+     * If applied, member clicks "Apply" button.
 </details>
 
 <details>

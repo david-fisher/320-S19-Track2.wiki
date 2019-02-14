@@ -98,7 +98,12 @@ Click to expand
 * Back-end
   * Node.js
   * PHP
-* Web hosting?
+* Web hosting
+  * GoDaddy
+  * Bluehost
+  * HostGator
+* Web server
+  * Apache HTTP Server
 * Database
   * mySQL
   * mongoDB

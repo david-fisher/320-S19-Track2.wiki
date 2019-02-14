@@ -3,7 +3,7 @@
 
 | Position | Name | Github ID |
 | ------------- | ------------- | ------------- |
-| Team Manager  | Thomas Katz | - |
+| Team Manager  | Thomas Katz | thomask156 |
 | Team Leader  | Derek Enlow  | necrotoxin44 |
 | Secretary | Robert Jewell | rjewell808 |
 | Integration Liaison | Brian Cianciola | BrianCian |

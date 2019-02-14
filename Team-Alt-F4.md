@@ -13,8 +13,9 @@
 <summary><b>Member</b></summary>
 
 * Member logs into account
-  1. Member asked to enter valid username and password.
-  2. Member clicks "Log in" button to enter account.
+  1. Member greeted with log in page.
+  2. Member asked to enter valid username and password.
+  3. Member clicks "Log In" button to enter account.
 
 * Member invites nonmember
   1. Logged-in member goes to Invite section (clicks on a top bar section)

@@ -45,10 +45,15 @@
 <summary><b>Idol</b></summary>
 
 * Idol joins via invitation from owner.
-  1. See member
+  1. Idol receives a special invite link from the owner
+  2. Idol is brought to a sign up page
+  3. Idol signs up with their credentials. 
+
 
 * Idol invites a nonmember.
-  1. See member (but does not cost points)
+  1. Idol member goes to Invite section (clicks on a top bar section).
+  2. Idol types in an email address for the nonmember they wish to invite (system checks for valid email address).
+  3. Idol's invitation gets sent by email to the given email address, which contains a link to join Members Only. 
   
 </details>
 

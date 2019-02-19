@@ -45,11 +45,11 @@
 <summary><b>Idol</b></summary>
 
 * Idol joins via invitation from owner.
-  1. Sub story here
+  1. See member
 
 * Idol invites a nonmember.
-  1. Sub story here
-
+  1. See member (but does not cost points)
+  
 </details>
 
 <details>

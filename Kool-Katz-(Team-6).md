@@ -8,4 +8,9 @@
 | Secretary | Robert Jewell | rjewell808 |
 | Integration Liaison | Brian Cianciola | BrianCian |
 | Customer Liaison | Dan Walsh | walshdan9163 |
-| Extra Man | Thomas Manning | tcmanning | 
+| Extra Man | Thomas Manning | tcmanning |
+
+## Model 1 Responsibilities
+*  URL Shortening / Tracking
+*  Image Filtering
+*  Sponsored Item Insertion

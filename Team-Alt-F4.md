@@ -123,7 +123,7 @@ Click to expand
 * Image Processing
 </details>
 
-## Requirement Ideas
+## Model 2
 <details>
 <summary>
 Click to expand

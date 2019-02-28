@@ -121,6 +121,20 @@ Click to expand
     * (+) Test payments
     * (-) $0.30 base charge (but offers other pricing models, need to check) 
 * Image Processing
+</details>
 
-</details>   
+## Requirement Ideas
+<details>
+<summary>
+Click to expand
+</summary>
+
+* Log in (need email address, password)
+* Log out
+* Credit card processing activities (e.g. monthly charging)
+* Registration
+* Uploading photos
+* Status/ comment postings
+</details>
+   
  

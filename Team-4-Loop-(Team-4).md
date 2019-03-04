@@ -7,3 +7,41 @@
 | Integration Liason | Robert Scibelli | rscibelli@umass.edu  | rscibelli   |
 | Technical Leader   | Geon Yoon       | gyoon@umass.edu      | geonyoon    |
 
+
+
+<details>
+<summary>New Members</summary>
+
+
+</details>
+
+
+<details>
+<summary>Members</summary>
+
+
+</details>
+
+
+<details>
+<summary>Admin</summary>
+
+
+</details>
+
+
+
+<details>
+<summary>Idol</summary>
+
+
+
+</details>
+
+
+<details>
+<summary>System</summary>
+
+
+hi
+</details>

@@ -50,10 +50,15 @@
 
 15. John is attempting to log in to “Members Only”  from the home page but forgets his password. The home page has a “Forgot Password” option which John will select to start the process of resetting his password. Selecting the option will send make a text-box appear where John will have to enter his current profile’s credit card information and the system will compare the entered information to the credit card information linked to his profile in the database to verify that it is actually John asking for a password reset. If verified, a link will be sent to John’s email in which John can reset his “Members Only” password. Clicking the link will direct John to a web page of “Members Only” where he will type his new password into a textbox. John will then select the “Save” button under his new password to update the change. The new password change will be reflected in the database. 
 
+
+<details>
+<summary><b>Admins/b></summary>
 16. Alex is an admin and can filter any member’s photos for various reasons. Alex can filter a photo of a member to add sponsored content to advertise “Members Only” sponsors to generate more revenue. Alex can use the filter options on any member’s photos to make it more suitable to Alex’s tastes. The owner of the photo will only see the original photo that they had uploaded. Every other member who can view Alex’s profile will see the updated photo that Alex had created. These filters and addition of sponsored content can always be removed or reversed by Alex if he deems it as necessary. 
 
 17. An administrator, Alex will be monitoring the accumulated timeline of all members from “Members Only” as that is one his roles as an admin. Since Members Only is an 18+ social media site, most explicit and all adult content is allowed. However, If Alex notices a post that contains illegal content that violates the terms of services such as child pornography, Alex will remove the photo from the accumulated timeline ensuring no other member on the application can view the post.
 
+<details>
+<summary><b>System</b></summary>
 18. The system charges John’s credit card 30 cents every month in order to generate profits for “Members Only”. From the date, John signed up, John has to authorize “Members Only” to charge him every month to use its services. Every four months on that date John signed up, the system will run that credit card information for the monthly rate (Story 19).  Implementation of the credit card system processing depends on exactly what we are looking for, and our budget. We may utilize Paypal but its processing fees are too high but its brand and reliability will give members a sense of security. Stripe is cheaper and has many detailed options on how we conduct charges but is not as known and is more susceptible to fraudulent activity. 
 
 19. The system confirms the amount (30 cents) charged to John’s bank account quarterly by sending John an email listing the amount of money he had paid for the current month’s membership iteration. John will have the ability to select “Confirm” or “Deny” for the message. If confirmed, his bank account will be charged 30 cents just as normal. If it is denied, John loses his privileges to use “Members Only” until he confirms the current month’s payment. His information will still be stored in the database even if he denies the payment. This confirmation is required because John may forget that he is being charged monthly to use “Members Only” since it is such a miniscule amount. 
@@ -61,6 +66,9 @@
 
 20. The system transfers user information from John’s UI interactions to our MySQL database. We will collect information including John’s IP address, the page he came from, and the time spent hovering over each graphic element. Moreover, we will keep track of information about the time he spends viewing specific users’ posts and photos in order to fuel powerful predictive analytics that can be used to better tailor content to John’s interest during his next visit. 
 
+
+<details>
+<summary><b>Idols</b></summary>
 21. Lebron James is an idol on “Members Only” and was paid to create an account by the application. As an idol, the points system does not apply to Lebron James and he has an unlimited amount of invites to send out to any prospective members. Lebron can paste his own custom registration link to “Members Only” anywhere a link can be posted to allow more members to join “Members Only”. Any prospective member can click the link and begin the registration process (Story 1). 
 
 22. As an idol, Lebron James has the same functionality as members. 

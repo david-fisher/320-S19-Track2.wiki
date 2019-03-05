@@ -9,9 +9,6 @@
 
 # User Stories 
 
-[Template](https://github.com/zpolwrek/Alt-F4) ---
-[Bootstrap Docs](https://getbootstrap.com/docs/4.1/components/alerts/)
-
 <details>
 <summary><b>Member</b></summary>
 

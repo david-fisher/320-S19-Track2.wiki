@@ -61,43 +61,47 @@
 
 <details>
 <summary><b>System</b></summary>
-18. The system charges John’s credit card 30 cents every month in order to generate profits for “Members Only”. From the date, John signed up, John has to authorize “Members Only” to charge him every month to use its services. Every four months on that date John signed up, the system will run that credit card information for the monthly rate (Story 19).  Implementation of the credit card system processing depends on exactly what we are looking for, and our budget. We may utilize Paypal but its processing fees are too high but its brand and reliability will give members a sense of security. Stripe is cheaper and has many detailed options on how we conduct charges but is not as known and is more susceptible to fraudulent activity. 
+1.  The system charges John’s credit card 30 cents every month in order to generate profits for “Members Only”. From the date, John signed up, John has to authorize “Members Only” to charge him every month to use its services. Every four months on that date John signed up, the system will run that credit card information for the monthly rate (Story 19).  Implementation of the credit card system processing depends on exactly what we are looking for, and our budget. We may utilize Paypal but its processing fees are too high but its brand and reliability will give members a sense of security. Stripe is cheaper and has many detailed options on how we conduct charges but is not as known and is more susceptible to fraudulent activity. 
 
-19. The system confirms the amount (30 cents) charged to John’s bank account quarterly by sending John an email listing the amount of money he had paid for the current month’s membership iteration. John will have the ability to select “Confirm” or “Deny” for the message. If confirmed, his bank account will be charged 30 cents just as normal. If it is denied, John loses his privileges to use “Members Only” until he confirms the current month’s payment. His information will still be stored in the database even if he denies the payment. This confirmation is required because John may forget that he is being charged monthly to use “Members Only” since it is such a miniscule amount. 
+2. The system confirms the amount (30 cents) charged to John’s bank account quarterly by sending John an email listing the amount of money he had paid for the current month’s membership iteration. John will have the ability to select “Confirm” or “Deny” for the message. If confirmed, his bank account will be charged 30 cents just as normal. If it is denied, John loses his privileges to use “Members Only” until he confirms the current month’s payment. His information will still be stored in the database even if he denies the payment. This confirmation is required because John may forget that he is being charged monthly to use “Members Only” since it is such a miniscule amount. 
 
 
-20. The system transfers user information from John’s UI interactions to our MySQL database. We will collect information including John’s IP address, the page he came from, and the time spent hovering over each graphic element. Moreover, we will keep track of information about the time he spends viewing specific users’ posts and photos in order to fuel powerful predictive analytics that can be used to better tailor content to John’s interest during his next visit. 
+3. The system transfers user information from John’s UI interactions to our MySQL database. We will collect information including John’s IP address, the page he came from, and the time spent hovering over each graphic element. Moreover, we will keep track of information about the time he spends viewing specific users’ posts and photos in order to fuel powerful predictive analytics that can be used to better tailor content to John’s interest during his next visit. 
 
 </details>
 
 <details>
 <summary><b>Idols</b></summary>
-21. Lebron James is an idol on “Members Only” and was paid to create an account by the application. As an idol, the points system does not apply to Lebron James and he has an unlimited amount of invites to send out to any prospective members. Lebron can paste his own custom registration link to “Members Only” anywhere a link can be posted to allow more members to join “Members Only”. Any prospective member can click the link and begin the registration process (Story 1). 
+1. Lebron James is an idol on “Members Only” and was paid to create an account by the application. As an idol, the points system does not apply to Lebron James and he has an unlimited amount of invites to send out to any prospective members. Lebron can paste his own custom registration link to “Members Only” anywhere a link can be posted to allow more members to join “Members Only”. Any prospective member can click the link and begin the registration process (Story 1). 
 
-22. As an idol, Lebron James has the same functionality as members. 
+2. As an idol, Lebron James has the same functionality as members. 
 
 </details>
 
 <details>
 <summary><b>Non-Functional Requirements</b></summary>
-*   Web Server
-   * a.  We will require a web server to host Members Only online. 
-      *  i. Apache Tomcat can run as a server on localhost for demo purposes 
-      *  ii. Will host an API that contains methods for
-        *  1. Retrieving user's feed
-        *  2. Accepting customer information (credit card info, profile settings, etc.)
-        *  3. Securely storing information in our database (detailed below)
-        *  4. Generating and storing shortened URL for posts and user profiles (detailed below)
+
+
+
+*  Web Server
+   ** a.  We will require a web server to host Members Only online. 
+      ***  i. Apache Tomcat can run as a server on localhost for demo purposes 
+      *** ii. Will host an API that contains methods for
+        ****  1. Retrieving user's feed
+        ****  2. Accepting customer information (credit card info, profile settings, etc.)
+        ****  3. Securely storing information in our database (detailed below)
+        ****  4. Generating and storing shortened URL for posts and user profiles (detailed below)
+
 *   Web application Framework
-    * a.  The server will serve the members-only web application to users
-       *  i. ReactJS can be used to develop a web application can be served by Tomcat
-          * 1. Fast web page load speed, very popular so good documentation, runs on JavaScript so good compatibility with 
-             HTML, quick to learn.
+    ** a.  The server will serve the members-only web application to users
+       ***  i. ReactJS can be used to develop a web application can be served by Tomcat
+          ***** 1. Fast web page load speed, very popular so good documentation, runs on JavaScript so good compatibility 
+                   with HTML, quick to learn.
 *  Database
     * a. We will use a database to store each member’s posts and photos to our database over time. 
    *  b. We will also store each member’s personal information that they used to enlist to the website. 
     * c. We will be using MySQL for a number of reasons
-       * i. It is open source and free to use
+       * i. It is open source and is free to use
        * ii. MySQL is accessible for every operating system. It additionally is compatible with many languages such as 
            Node.js, Ruby, C#, C++, Java, Perl, Python, and PHP.
        * iii. MySQL is very secure and reliable. 
@@ -108,7 +112,7 @@
     *  b. We will be using Paypal 
        *  i. Paypal is one of the biggest credit card processing services out there and provides great security. 
         * ii. Paypal is very easy to set up and use. 
-       *  iii. Paypal is very flexible and can be integrated with var5.ious platforms. 
+       *  iii. Paypal is very flexible and can be integrated with various platforms. 
 
 *  URL Shortening
      *  a. YOURLS: Your Own URL Shortener

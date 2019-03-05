@@ -49,7 +49,7 @@
 14. John unfollows another member Jake in order to remove him from his timeline because he is tired of seeing Jake’s post. Jake is a member of Members Only that John did not invite. John will navigate to Jake’s profile page in order to perform this action. Once he arrives at Jake’s page there will be a button on the right-hand sign that says ‘Unfollow.’ This button will not be available if John invited Jake to “Members Only” because he is not allowed to unfollow people that you invited. After selecting the button, Jake’s activity will be removed from John’s timeline, and John will be redirected to the Members Only timeline. John will never be able to follow or see any content from Jake again.
 
 15. John is attempting to log in to “Members Only”  from the home page but forgets his password. The home page has a “Forgot Password” option which John will select to start the process of resetting his password. Selecting the option will send make a text-box appear where John will have to enter his current profile’s credit card information and the system will compare the entered information to the credit card information linked to his profile in the database to verify that it is actually John asking for a password reset. If verified, a link will be sent to John’s email in which John can reset his “Members Only” password. Clicking the link will direct John to a web page of “Members Only” where he will type his new password into a textbox. John will then select the “Save” button under his new password to update the change. The new password change will be reflected in the database. 
-
+</details>
 
 <details>
 <summary><b>Admins/b></summary>

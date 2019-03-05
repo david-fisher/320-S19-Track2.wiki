@@ -11,6 +11,8 @@
 | Extra Man | Duc Nguyen | vcoz17 | 
 
 
+##Task
+Front End Development
 ## User Stories 
 
 <details>
@@ -18,7 +20,7 @@
 
 1. John is 18+ and creates an account to join “Members Only” to join the new social media application through an invitation link he received through email from a previous existing member.  John will select the link and be redirected to the sign-up page where multiple text fields will be needed to be completed containing John’s personal information such as his billing address and credit card information so the system can verify that it is John signing up for “Members Only”. He will then hit the register button after he is done filling out all of his info and checking off the “Terms of Services” checkbox. The system will process John’s payment info in order to validate the information entered. If his information is validated using a credit card processing software and there is a secure connection, then his info will be stored into the database and the browser will display John’s new profile. The default profile picture for all new members is a silhouette of a person. If there is a loss of connection while his information is being validated, John’s information will be stored first and then validated when there is a secure connection. The system will allocate 50 points to the member who invited John to “Members Only”.  
 
-2. John wants to invite a user to members only. On the navigation bar, he selects the ‘Send Invite’ button. John is brought to a new webpage where there exists an input field for the email of the user he wants to invite, and a button labeled ‘Confirm Invitation’ for John to select when he is finished inputting the email. This will send an email with an account creation link(FIX?) to the user that was invited. John proceeds to send an invitation to two people: Drake, and Josh. Josh sees the email and selects the invitation link. Josh creates his account (dont need to elaborate?) and John obtains 50 points for successfully inviting a member. Drake, on the other hand, does not want to join Members Only, and the invitation link expires after Drake waits for 4 days from when he received it. This invite is now considered ‘rejected’, and John loses 25 points, as he failed to invite a member.
+2. John wants to invite a user to members only. On the navigation bar, he selects the ‘Send Invite’ button. John is brought to a new webpage where there exists an input field for the email of the user he wants to invite, and a button labeled ‘Confirm Invitation’ for John to select when he is finished inputting the email. This will send an email with an account creation link to the user that was invited. John proceeds to send an invitation to two people: Drake, and Josh. Josh sees the email and selects the invitation link. Josh creates his account and John obtains 50 points for successfully inviting a member. Drake, on the other hand, does not want to join Members Only, and the invitation link expires after Drake waits for 4 days from when he received it. This invite is now considered ‘rejected’, and John loses 25 points, as he failed to invite a member.
 
 
 3.  John logs into “Members Only” to view other people’s posts and statuses on his timeline. He will navigate to the “Members Only” login webpage from the homepage. He will enter his email address and password into the respective fields and will select the “login” button after he enters his login credentials. The system checks to see if his credentials are correct and if they are, he is logged in and redirected to his timeline

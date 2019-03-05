@@ -82,7 +82,7 @@ Admin Ashley want to add a link and hashtag advertising tickets to an upcoming e
 
 </details>
 
-## Requirement Ideas
+# Requirement Ideas
 <details>
 <summary>
 Click to expand
@@ -113,7 +113,7 @@ Click to expand
 * Image Processing
 </details>
 
-## Model 2
+# Model 2
 <details>
 <summary>
 Click to expand

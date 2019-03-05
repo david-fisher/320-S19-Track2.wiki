@@ -94,13 +94,13 @@ https://docs.google.com/drawings/d/1r8tXmrPb9B0ixq3GdAl3n4Fz26DM9N3pHodoWpZvzVM/
   * Gunicorn server for committing the changes
 
 **10. MEMBER VIEWS OTHER PROFILES**
-* Alex and Larry are both members of Members Only and their profiles are public. Alex is scrolling through the homepage and comes across Larry's post. Alex wants to view Larry's profile. Alex selects Larry's name on the post. The link takes Alex to Larry's profile. Larry's profile displays his name, address, phone number, birthdate along with the ‘block this member’ button (story 19). Now Alex can stalk Larry while he sleeps.
+* Alex and Larry are both members of Members Only and their profiles are public. Alex is scrolling through the homepage and comes across Larry's post. Alex wants to view Larry's profile. Alex selects Larry's name on the post. The link takes Alex to Larry's profile. Larry's profile displays his name, address, phone number, birthdate along with the ‘block this member’ button (story #19). Now Alex can stalk Larry while he sleeps.
 * Nonfunctional requirements: 
   * Gunicorn server for committing the changes
   * PostgreSQL database for storing the information on Alex’s ‘visit’
 
 **11. MEMBER POSTS A SHORTENED URL/LINK**
-* Alex is a member of Members Only. Alex wants to post a link within a text-based post. Alex posts a link to a valid URL within his post or comment. The system must recognize this link and send it to be shortened with our url shortener. Alex’s post or comment appears with the properly shortened link. 
+* Alex is a member of Members Only. Alex wants to post a link within a text-based post. Alex posts a link to a valid URL within his post or comment. The system must recognize this link and send it to be shortened with our URL shortener. Alex’s post or comment appears with the properly shortened link. 
 * Nonfunctional requirements: 
   * Gunicorn server for committing the changes and URL shortening 
   * PostgreSQL database for storing the new post
@@ -112,7 +112,7 @@ https://docs.google.com/drawings/d/1r8tXmrPb9B0ixq3GdAl3n4Fz26DM9N3pHodoWpZvzVM/
   * PostgreSQL for storing Alex’s post and his number of points
 
 **13. MEMBER POSTS COMMENT ON A STATUS**
-* Alex is a member of Members Only. One day while browsing through the Members Only homepage, Alex notices Larry’s status about not feeling great that day. Alex wants to know what is wrong with Larry. He selects ‘Comment’ button that opens up a keyboard prompt for him to enter his question. Alex then types his question in the text field and selects ‘Comment’ or presses ‘Enter’ on his keyboard. By posting a comment Alex has earned 20 points towards his Members Only account. Alex can also include any hashtags he wants as well as URLs. Alex’s question is then displayed in text underneath the status to be displayed to the author, as well as all of his followers of the Members Only community. The contents of Alex’s question are now permanently displayed in the comments section underneath Larry’s status.
+* Alex is a member of Members Only. One day while browsing through the Members Only homepage, Alex notices Larry’s status about not feeling great that day. Alex wants to know what is wrong with Larry. He selects ‘Comment’ button that opens up a keyboard prompt for him to enter his question. Alex then types his question in the text field and selects ‘Comment’ or presses ‘Enter’ on his keyboard. By posting a comment Alex has earned 20 points towards his Members Only account. Alex can also include any hashtags or URLs he wants. Alex’s question is then displayed in text underneath the status to be displayed to the author, as well as all of his followers of the Members Only community. The contents of Alex’s question are now permanently displayed in the comments section underneath Larry’s status.
 * Nonfunctional requirements: 
   * Gunicorn server for committing the changes to the post
   * PostgreSQL database for storing the post, Alex’s comment and his number of points
@@ -139,7 +139,7 @@ https://docs.google.com/drawings/d/1r8tXmrPb9B0ixq3GdAl3n4Fz26DM9N3pHodoWpZvzVM/
   * Cloudinary for any image filtering Alex performs
 
 **17. MEMBER POSTS COMMENT ON PHOTO**
-* Alex is a member of Members Only. One day while browsing through the Members Only homepage, Alex notices a photo of a beautiful landscape. Interested to find the location of this landscape, Alex decides to ask the author of this post where the photo was shot. Alex uses the ‘Comment’ button that opens up a keyboard prompt for him to enter his question. Alex then types his question in the text field and selects ‘Comment’ or presses ‘Enter’ on his keyboard. Alex can also include any hashtags he wants as well as URLs. By posting a comment Alex has earned 20 points towards his Members Only account. Alex’s question is then displayed in text underneath the photo to be displayed to the author, as well as all of his followers of the Members Only community. The contents of Alex’s question are now permanently displayed in the comments section underneath the photo.
+* Alex is a member of Members Only. One day while browsing through the Members Only homepage, Alex notices a photo of a beautiful landscape. Interested to find the location of this landscape, Alex decides to ask the author of this post where the photo was shot. Alex uses the ‘Comment’ button that opens up a keyboard prompt for him to enter his question. Alex then types his question in the text field and selects ‘Comment’ or presses ‘Enter’ on his keyboard. Alex can also include any hashtags or URLs he wants. By posting a comment Alex has earned 20 points towards his Members Only account. Alex’s question is then displayed in text underneath the photo to be displayed to the author, as well as all of his followers of the Members Only community. The contents of Alex’s question are now permanently displayed in the comments section underneath the photo.
 * Nonfunctional requirements: 
   * Gunicorn server for committing the changes to the post
   * PostgreSQL database for storing the photo, Alex’s comment and his number of points
@@ -176,7 +176,7 @@ https://docs.google.com/drawings/d/1r8tXmrPb9B0ixq3GdAl3n4Fz26DM9N3pHodoWpZvzVM/
   * Cloudinary for any image filtering performed
 
 **22. ADMIN COMMENTS ON USER’S STATUS**
-* Dave is an admin of Members Only. Dave sees a recent status a member Alex has posted about how great new Eminem song is. Dave decided to leave a comment to Alex’s post that includes a hashtag #eminem and/or a URL to the video to the Eminem song in question. Dave selects the ‘Comment’ button on Alex’s status where he enters his comment and then selects ‘Comment’ or presses ‘Enter’ on his keyboard. The contents of Dave’s comment are now permanently displayed in the comments section underneath Alex’s status and are visible to everyone but Alex.
+* Dave is an admin of Members Only. Dave sees a recent status a member Alex has posted about how great the new Eminem song is. Dave decided to leave a comment to Alex’s post that includes a hashtag #eminem and/or a URL to the video to the Eminem song in question. Dave selects the ‘Comment’ button on Alex’s status where he enters his comment and then selects ‘Comment’ or presses ‘Enter’ on his keyboard. The contents of Dave’s comment are now permanently displayed in the comments section underneath Alex’s status and are visible to everyone but Alex.
 * Nonfunctional requirements: 
   * Gunicorn server for committing the changes
   * PostgreSQL database for storing changes to the Alex’s post
@@ -206,7 +206,7 @@ https://docs.google.com/drawings/d/1r8tXmrPb9B0ixq3GdAl3n4Fz26DM9N3pHodoWpZvzVM/
 <summary><b>Owners</b></summary>
 
 **26. OWNER INVITES IDOLS (IDOLS ARE PAID)**
-* Nick is one of the owners of Members Only. He decides he wants Eminem to be one of the idols of Members Only. He gets in touch with Eminem and after they have agreed on the price, he sends him an invitation link. Eminem accepts the invitation and registers (story #2). Now Nick can go to settings and mark Eminem as an 'idol' ensuring Eminem is never getting charged, has unlimited points for invitations, his private information (address, phone number, birthdate) is not visible to the members and that he cannot block (story #19) any of the members.
+* Nick is one of the owners of Members Only. He decides he wants Eminem to be one of the idols of Members Only. He gets in touch with Eminem, and after they have agreed on a price, he sends him an invitation link. Eminem accepts the invitation and registers (story #2). Now Nick can go to the settings and mark Eminem as an 'idol', ensuring Eminem is never getting charged, has unlimited points for invitations, his private information (address, phone number, birthdate) is not visible to the members and that he cannot block (story #19) any of the members.
 * Nonfunctional requirements: 
   * Gunicorn server for committing the changes to Eminem’s account
   * PostgreSQL database for storing the information on Eminem
@@ -219,7 +219,7 @@ https://docs.google.com/drawings/d/1r8tXmrPb9B0ixq3GdAl3n4Fz26DM9N3pHodoWpZvzVM/
   * Built-in Django feature for user authentication 
 
 **28. OWNER DELETES DATA**
-* Nick is the owner of Members Only. Nick logs into their owner account. Every item/entity has a ‘delete’ button (photos, posts, comments, accounts). Nick sees a post that offends him and hits the ‘delete’ button on this post. When button is selected, there’s no going back - the data is permanently deleted from the site and removed from Nick’s page view. The data however remains in the database.
+* Nick is the owner of Members Only. Nick logs into their owner account. Every item/entity has a ‘delete’ button (photos, posts, comments, accounts). Nick sees a post that offends him and hits the ‘delete’ button on this post. When button is selected, there’s no going back - the data is permanently deleted from the site and removed from Nick’s page view. The data, however, remains in the database.
 * Nonfunctional requirements: 
   * Gunicorn server for committing the changes
   * PostgreSQL database for the targeted data to be marked as no longer on the website
@@ -232,9 +232,9 @@ https://docs.google.com/drawings/d/1r8tXmrPb9B0ixq3GdAl3n4Fz26DM9N3pHodoWpZvzVM/
 
 **29. SYSTEM CHARGES CREDIT CARD AN AMOUNT**
 * The system charges member Alex’s card because it has been a month since his last transaction. System randomly determines amount to charge (between $0.20 and $0.45). Payment processor charges card and reports whether or not it was approved.
-  * If payment approved:
+  * If the payment is approved:
     * Server notes date, time, and amount of transaction into user history (to potentially verify later: every 2-3 months)
-  * If payment denied:
+  * If the payment is denied:
     * Server marks account as ‘not in good standing’ (member needs to update their credit card and until they do so their account is blocked)
 * Nonfunctional requirements: 
   * Gunicorn server for noting the transaction details

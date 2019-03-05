@@ -72,41 +72,41 @@ Duc Nguyen
 
 
 
-1. Web Server
-   a.  We will require a web server to host Members Only online. 
-       i. Apache Tomcat can run as a server on localhost for demo purposes 
-       ii. Will host an API that contains methods for
-         1. Retrieving user's feed
-         2. Accepting customer information (credit card info, profile settings, etc.)
-         3. Securely storing information in our database (detailed below)
-         4. Generating and storing shortened URL for posts and user profiles (detailed below)
-2. Web application Framework
-    a.  The server will serve the members-only web application to users
-        i. ReactJS can be used to develop a web application can be served by Tomcat
-          1. Fast web page load speed, very popular so good documentation, runs on JavaScript so good compatibility with 
+*   Web Server
+   * a.  We will require a web server to host Members Only online. 
+      *  i. Apache Tomcat can run as a server on localhost for demo purposes 
+      *  ii. Will host an API that contains methods for
+        *  1. Retrieving user's feed
+        *  2. Accepting customer information (credit card info, profile settings, etc.)
+        *  3. Securely storing information in our database (detailed below)
+        *  4. Generating and storing shortened URL for posts and user profiles (detailed below)
+*   Web application Framework
+    * a.  The server will serve the members-only web application to users
+       *  i. ReactJS can be used to develop a web application can be served by Tomcat
+          * 1. Fast web page load speed, very popular so good documentation, runs on JavaScript so good compatibility with 
              HTML, quick to learn.
-3. Database
-    a. We will use a database to store each member’s posts and photos to our database over time. 
-    b. We will also store each member’s personal information that they used to enlist to the website. 
-    c. We will be using MySQL for a number of reasons
-       i. It is open source and free to use
-       ii. MySQL is accessible for every operating system. It additionally is compatible with many languages such as 
+*  Database
+    * a. We will use a database to store each member’s posts and photos to our database over time. 
+   *  b. We will also store each member’s personal information that they used to enlist to the website. 
+    * c. We will be using MySQL for a number of reasons
+       * i. It is open source and free to use
+       * ii. MySQL is accessible for every operating system. It additionally is compatible with many languages such as 
            Node.js, Ruby, C#, C++, Java, Perl, Python, and PHP.
-       iii. MySQL is very secure and reliable. 
-       iv.  MySQL does not take a lot of space and is very flexible. 
+       * iii. MySQL is very secure and reliable. 
+       * iv.  MySQL does not take a lot of space and is ver4.y flexible. 
 
-4. Credit Card Verification Software
-     a. Third-party API used to verify the credit card information supplied by a prospective user.
-     b. We will be using Paypal 
-        i. Paypal is one of the biggest credit card processing services out there and provides great security. 
-        ii. Paypal is very easy to set up and use. 
-        iii. Paypal is very flexible and can be integrated with various platforms. 
+*  Credit Card Verification Software
+     * a. Third-party API used to verify the credit card information supplied by a prospective user.
+    *  b. We will be using Paypal 
+       *  i. Paypal is one of the biggest credit card processing services out there and provides great security. 
+        * ii. Paypal is very easy to set up and use. 
+       *  iii. Paypal is very flexible and can be integrated with var5.ious platforms. 
 
-5. URL Shortening
-      a. YOURLS: Your Own URL Shortener
-         i. Open source PHP scripts to set up a URL-shortening system on running on our own services
-         ii. Comes with traffic analysis, decent documentation, easy to install
-         iii. Can easily store URL along with other relevant information in our database
+*  URL Shortening
+     *  a. YOURLS: Your Own URL Shortener
+         * i. Open source PHP scripts to set up a URL-shortening system on running on our own services
+         * ii. Comes with traffic analysis, decent documentation, easy to install
+         * iii. Can easily store URL along with other relevant information in our database
 
 
 

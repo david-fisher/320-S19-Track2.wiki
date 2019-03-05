@@ -53,9 +53,9 @@
 
 <details>
 <summary><b>Admins</b></summary>
-16. Alex is an admin and can filter any member’s photos for various reasons. Alex can filter a photo of a member to add sponsored content to advertise “Members Only” sponsors to generate more revenue. Alex can use the filter options on any member’s photos to make it more suitable to Alex’s tastes. The owner of the photo will only see the original photo that they had uploaded. Every other member who can view Alex’s profile will see the updated photo that Alex had created. These filters and addition of sponsored content can always be removed or reversed by Alex if he deems it as necessary. 
+1. Alex is an admin and can filter any member’s photos for various reasons. Alex can filter a photo of a member to add sponsored content to advertise “Members Only” sponsors to generate more revenue. Alex can use the filter options on any member’s photos to make it more suitable to Alex’s tastes. The owner of the photo will only see the original photo that they had uploaded. Every other member who can view Alex’s profile will see the updated photo that Alex had created. These filters and addition of sponsored content can always be removed or reversed by Alex if he deems it as necessary. 
 
-17. An administrator, Alex will be monitoring the accumulated timeline of all members from “Members Only” as that is one his roles as an admin. Since Members Only is an 18+ social media site, most explicit and all adult content is allowed. However, If Alex notices a post that contains illegal content that violates the terms of services such as child pornography, Alex will remove the photo from the accumulated timeline ensuring no other member on the application can view the post.
+2. An administrator, Alex will be monitoring the accumulated timeline of all members from “Members Only” as that is one his roles as an admin. Since Members Only is an 18+ social media site, most explicit and all adult content is allowed. However, If Alex notices a post that contains illegal content that violates the terms of services such as child pornography, Alex will remove the photo from the accumulated timeline ensuring no other member on the application can view the post.
 
 </details>
 
@@ -84,18 +84,18 @@
 
 
 *  Web Server
-   ** a.  We will require a web server to host Members Only online. 
-      ***  i. Apache Tomcat can run as a server on localhost for demo purposes 
-      *** ii. Will host an API that contains methods for
-        ****  1. Retrieving user's feed
-        ****  2. Accepting customer information (credit card info, profile settings, etc.)
-        ****  3. Securely storing information in our database (detailed below)
-        ****  4. Generating and storing shortened URL for posts and user profiles (detailed below)
+   * a.  We will require a web server to host Members Only online. 
+      *  i. Apache Tomcat can run as a server on localhost for demo purposes 
+      *ii. Will host an API that contains methods for
+        *  1. Retrieving user's feed
+        *  2. Accepting customer information (credit card info, profile settings, etc.)
+        *  3. Securely storing information in our database (detailed below)
+        *  4. Generating and storing shortened URL for posts and user profiles (detailed below)
 
 *   Web application Framework
-    ** a.  The server will serve the members-only web application to users
-       ***  i. ReactJS can be used to develop a web application can be served by Tomcat
-          ***** 1. Fast web page load speed, very popular so good documentation, runs on JavaScript so good compatibility 
+    * a.  The server will serve the members-only web application to users
+       *  i. ReactJS can be used to develop a web application can be served by Tomcat
+          * 1. Fast web page load speed, very popular so good documentation, runs on JavaScript so good compatibility 
                    with HTML, quick to learn.
 *  Database
     * a. We will use a database to store each member’s posts and photos to our database over time. 

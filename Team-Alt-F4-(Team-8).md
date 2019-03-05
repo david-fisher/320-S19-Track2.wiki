@@ -88,7 +88,28 @@ Admin Ashley want to add a link and hashtag advertising tickets to an upcoming e
 Click to expand
 </summary>
 
+### Frontend
+React
+React is a widely used front-end development framework that works well with node.js and is highly flexible by using components to render objects efficiently. It’s a Javascript library that’s specifically designed to build clean UXs faster. 
+https://reactjs.org/
+Server
+Node.js
+Node.js is a widely used server-side scripting language. It’s asynchronous programming and runs on most common platforms, running JS on the server. It’s also open source and free. 
+https://nodejs.org/en/
+### Database
+mySQL
+mySQL is an RDBMS: a relational database management system that uses SQL. It’s free and open source software, and it’s very widely used. It has strict, predefined schema so that our data is stored in a consistent and predictable manner, with easy set-up environments and access to the data. We will use mySQL to store accounts data, including login credentials and posts and photo references. mySQL also allows us to update accounts data easily. It’s owned by Oracle Corp, and works with most common platforms. 
+https://www.mysql.com/
+
+### Payment Processing
+Paypal Micropayments
+Paypal Micropayments is one of the few payment processing companies that has reasonable fees for small payments. This is important as large flat fees, like the $0.30 many other companies charge, eat into a majority of our profits. Paypal offers a 5% + $0.05 fee per transaction which, for a $0.30 charge, would leave us with $0.235. Paypal has the added benefit of being trusted and secure so we do not need to worry about vulnerabilities.
+https://www.paypal.com/us/home
 
+### Image Processing
+CamanJS
+CamanJS is a simple client side image processing library that has built in image filters that are easily extendable so we can add new ones. CamanJS has other photo manipulation function like the ability to add layers. This is very useful for adding sponsored content into existing photos. 
+http://camanjs.com/
 
 </details>
 

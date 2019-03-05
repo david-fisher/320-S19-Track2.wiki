@@ -46,6 +46,8 @@
 hi
 </details>
 
+
+## Non-functional Requirement
 <details>
 <summary>Non-functional Requirement</summary>
 <center><h3><b>Non-Functional Requirement</b></h3></center>

@@ -14,3 +14,6 @@
 *  URL Shortening / Tracking
 *  Image Filtering
 *  Sponsored Item Insertion
+
+## User Stories
+https://drive.google.com/open?id=1q82kSfEKl-zjKLSf9yZMShepdhHuZpr2

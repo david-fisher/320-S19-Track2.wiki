@@ -82,35 +82,14 @@ Admin Ashley want to add a link and hashtag advertising tickets to an upcoming e
 
 </details>
 
-# Requirement Ideas
+# Non-Functional Requirements
 <details>
 <summary>
 Click to expand
 </summary>
 
-* Front-end
-  * Bootstrap -> CSS
-  * AngularJS
-  * ReactJS
-  * JS
-* Back-end
-  * Node.js
-  * PHP
-* Web hosting
-  * GoDaddy
-  * Bluehost
-  * HostGator
-* Web server
-  * Apache HTTP Server
-* Database
-  * mySQL
-  * mongoDB
-* Payment Processing
-  * Stripe
-    * (+) Reoccurring payments
-    * (+) Test payments
-    * (-) $0.30 base charge (but offers other pricing models, need to check) 
-* Image Processing
+
+
 </details>
 
 # Model 2

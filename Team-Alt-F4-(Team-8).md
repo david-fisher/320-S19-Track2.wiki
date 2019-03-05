@@ -127,6 +127,7 @@ Click to expand
 * Registration
 * Uploading photos
 * Status/ comment postings
+
 </details>
    
  

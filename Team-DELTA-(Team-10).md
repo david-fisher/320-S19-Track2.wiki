@@ -11,15 +11,6 @@
 | Extra Man | Duc Nguyen | vcoz17 | 
 
 
-Delta: User Stories 
-
-Kevin Gill
-Tenzin Nanglo
-Nicholas Sichalov
-Varun Iyer
-Duc Nguyen
-
-
 #User Stories 
 
 

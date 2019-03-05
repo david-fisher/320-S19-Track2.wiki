@@ -11,7 +11,7 @@
 | Extra Man | Duc Nguyen | vcoz17 | 
 
 
-#User Stories 
+## User Stories 
 
 
 1. John is 18+ and creates an account to join “Members Only” to join the new social media application through an invitation link he received through email from a previous existing member.  John will select the link and be redirected to the sign-up page where multiple text fields will be needed to be completed containing John’s personal information such as his billing address and credit card information so the system can verify that it is John signing up for “Members Only”. He will then hit the register button after he is done filling out all of his info and checking off the “Terms of Services” checkbox. The system will process John’s payment info in order to validate the information entered. If his information is validated using a credit card processing software and there is a secure connection, then his info will be stored into the database and the browser will display John’s new profile. The default profile picture for all new members is a silhouette of a person. If there is a loss of connection while his information is being validated, John’s information will be stored first and then validated when there is a secure connection. The system will allocate 50 points to the member who invited John to “Members Only”.  

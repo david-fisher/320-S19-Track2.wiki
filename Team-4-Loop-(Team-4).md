@@ -49,7 +49,7 @@ hi
 
 ## Non-functional Requirement
 <details>
-<summary>Click here to see detail</summary>
+<summary>Click here to view details</summary>
 <center><h3><b>Non-Functional Requirement</b></h3></center>
 
 ### FrontEnd 

@@ -307,35 +307,7 @@ The frontend sends the request to a backend. Frontend sends a request to the bac
 </details>
 
 
-<details>
-<summary>Members</summary>
 
-
-</details>
-
-
-<details>
-<summary>Admin</summary>
-
-
-</details>
-
-
-
-<details>
-<summary>Idol</summary>
-
-
-
-</details>
-
-
-<details>
-<summary>System</summary>
-
-
-hi
-</details>
 
 
 ## Non-functional Requirement

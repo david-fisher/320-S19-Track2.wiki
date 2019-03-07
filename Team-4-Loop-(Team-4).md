@@ -402,6 +402,7 @@ The frontend sends the request to a backend. Frontend sends a request to the bac
 
 <details>
 <summary>3/7/19 Meeting Outcomes</summary>
+
 - Adapter Design Pattern
 - Develop schemas?
 - Need to develop a conceptual / high level overview of basic database methods that every class will have

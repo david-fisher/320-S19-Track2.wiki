@@ -399,3 +399,20 @@ The frontend sends the request to a backend. Frontend sends a request to the bac
      approach it
 
 </details>
+
+<details>
+<summary>3/7/19 Meeting Outcomes</summary>
+- Adapter Design Pattern
+- Develop schemas?
+- Need to develop a conceptual / high level overview of basic database methods that every class will have
+   - get_item()
+   - add_item()
+   - remove_item()
+   - etc
+- Current idea: We create the classes with basic functionality of interacting with the database. We will then give these classes to the model groups so that they can implement the rest of the functionality for each class. This way we can develop individual tables for each class.
+   - Ex: USER
+      - get_email()
+      - get_pw()
+      - etc
+   - Then give these classes to model groups so that they can add whatever else / other functionality to the classes
+</details>

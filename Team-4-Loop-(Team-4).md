@@ -369,3 +369,30 @@ The frontend sends the request to a backend. Frontend sends a request to the bac
 - Much more query features of SQL than MySQL.
 
 </details>
+
+
+<details>
+<summary>3/7/19 Agenda</summary>
+- Reminder to get SQL installed on system and go through some tutorials to start learning it
+
+- Reminders to start creating preliminary drafts of SQL tables 
+  - Think about what parameters each table needs and how they are going to connect to other tables
+
+- Brainstorm some more potential tables
+
+- Talk to Prof. Fisher about what the "deliverables" are for our section of High Level Design
+   - What exactly are we supposed to have done for this assignment?
+
+- After figuring this out let's partition that workload. 
+
+- Start looking into how the interface is created
+  - Lets discuss how we might want to partition the work: Probably good to have a lead programmer and a lead designer
+     - Lead designer would create outlines of tables and how they will interact
+     - Lead programmer may work mostly on interface and the API associated with that
+     - Rest would actually implement data tables in SQL and do some simpler/smaller portions of interface API
+
+- Lets try and write some interface code
+   - Help us figure out how to start working on our portion of the project and set standards for how we are going to 
+     approach it
+
+</details>

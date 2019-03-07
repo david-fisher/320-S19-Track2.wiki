@@ -375,6 +375,7 @@ The frontend sends the request to a backend. Frontend sends a request to the bac
 
 <details>
 <summary>3/7/19 Agenda</summary>
+
 - Reminder to get SQL installed on system and go through some tutorials to start learning it
 
 - Reminders to start creating preliminary drafts of SQL tables 

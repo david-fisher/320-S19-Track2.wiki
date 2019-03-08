@@ -1,4 +1,5 @@
 # Kool Katz (Team 6)
+
 ## Team Members 
 
 | Position | Name | Github ID |
@@ -17,3 +18,36 @@
 
 ## User Stories
 https://drive.google.com/open?id=1q82kSfEKl-zjKLSf9yZMShepdhHuZpr2
+
+## Administration
+
+<details>
+<summary>Schedule</summary>
+
+<table>
+ <tr>
+  <th>Date</th>
+  <th>Events</th>
+ </tr>
+ <tr>
+  <td>March 13th, 2019</td>
+  <td>
+   <ul>
+    <li>Have high level design draft completed</li>
+   </ul>
+  </td>
+ </tr>
+ <tr>
+  <td>March 19th, 2019</td>
+  <td>
+   <ul>
+    <li>High Level Design Presentation
+     <ul>
+      <li>Robert and Derek Presenting</li>
+     </ul>
+    </li>
+   </ul>
+  </td>
+ </tr>
+</table>
+</details>

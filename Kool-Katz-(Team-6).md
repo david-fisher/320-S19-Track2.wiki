@@ -19,7 +19,7 @@
 ## User Stories
 https://drive.google.com/open?id=1q82kSfEKl-zjKLSf9yZMShepdhHuZpr2
 
-## Administration
+## Administrative
 
 <details>
 <summary>Schedule</summary>

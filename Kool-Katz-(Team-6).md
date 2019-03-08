@@ -11,6 +11,9 @@
 | Customer Liaison | Dan Walsh | walshdan9163 |
 | Extra Man | Thomas Manning | tcmanning |
 
+### Integration Liaison Contact
+bcianciola@umass.edu
+
 ## Model 1 Responsibilities
 *  URL Shortening / Tracking
 *  Image Filtering

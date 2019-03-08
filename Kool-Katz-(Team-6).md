@@ -33,10 +33,42 @@ https://drive.google.com/open?id=1q82kSfEKl-zjKLSf9yZMShepdhHuZpr2
   <th>Events</th>
  </tr>
  <tr>
+  <td>March 11th, 2019</td>
+  <td>
+   <ul>
+    <li>Team Meeting (tentative)
+     <ul>
+      <li>Review and discuss High Level Design draft</li>
+     </ul>
+    </li>
+   </ul>
+  </td>
+ </tr>
+ <tr>
   <td>March 13th, 2019</td>
   <td>
    <ul>
-    <li>Have high level design draft completed</li>
+    <li>Have High Level Design draft completed</li>
+   </ul>
+  </td>
+ </tr>
+ <tr>
+  <td>March 17th, 2019</td>
+  <td>
+   <ul>
+    <li>Have High Level Design presentation completed</li>
+   </ul>
+  </td>
+ </tr>
+ <tr>
+  <td>March 18th, 2019</td>
+  <td>
+   <ul>
+    <li>Team Meeting
+     <ul>
+      <li>Practice presentation</li>
+     </ul>
+    </li>
    </ul>
   </td>
  </tr>

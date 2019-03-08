@@ -43,7 +43,7 @@ https://drive.google.com/open?id=1q82kSfEKl-zjKLSf9yZMShepdhHuZpr2
    <ul>
     <li>High Level Design Presentation
      <ul>
-      <li>Robert and Derek Presenting</li>
+      <li>Robert and Derek presenting</li>
      </ul>
     </li>
    </ul>

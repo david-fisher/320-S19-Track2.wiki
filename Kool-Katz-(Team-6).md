@@ -1,4 +1,4 @@
-# Kool Katz 🕶🐱 (Team 6)
+# Kool Katz <img src="https://i.ibb.co/Y0d4xDK/fatcat.png" height="60" width="60"> (Team 6)
 
 ## 👥 Team Members 
 

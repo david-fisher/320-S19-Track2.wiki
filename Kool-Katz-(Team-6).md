@@ -1,6 +1,6 @@
-# Kool Katz (Team 6)
+# Kool Katz 🕶🐱 (Team 6)
 
-## Team Members 
+## 👥 Team Members 
 
 | Position | Name | Github ID |
 | ------------- | ------------- | ------------- |
@@ -25,7 +25,7 @@ https://drive.google.com/open?id=1q82kSfEKl-zjKLSf9yZMShepdhHuZpr2
 ## Administrative
 
 <details>
-<summary>Schedule</summary>
+<summary> 📅 Schedule</summary>
 
 <table>
  <tr>

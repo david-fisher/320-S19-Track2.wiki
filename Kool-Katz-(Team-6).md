@@ -33,12 +33,15 @@ https://drive.google.com/open?id=1q82kSfEKl-zjKLSf9yZMShepdhHuZpr2
   <th>Events</th>
  </tr>
  <tr>
-  <td>March 11th, 2019</td>
+  <td>March 12th, 2019</td>
   <td>
    <ul>
-    <li>Team Meeting (tentative)
+    <li>Team Meeting @1PM on Discord
      <ul>
       <li>Review and discuss High Level Design draft</li>
+      <li>Resolve possible discrepancy in the comment sponsored-item insertion user story
+      <li>Gather a better response for our database needs</li>
+      <li>Discuss responsibility grey areas and how to deal with them in HLD draft</li>
      </ul>
     </li>
    </ul>

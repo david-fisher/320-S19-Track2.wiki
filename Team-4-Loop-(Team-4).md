@@ -473,6 +473,7 @@ Then, each subsequent class will inherit these methods and then define class spe
 
 <details>
 <summary>3/21/19 Team Meeting</summary>
+
 - Discuss how we want to divide giving other database group feedback
 - Create our plan of action on how we want to act on our feedback
    - Talk to Prof. Fisher and figure out exactly how this DBAdaptor works. 

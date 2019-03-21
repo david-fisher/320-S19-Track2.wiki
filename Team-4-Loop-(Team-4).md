@@ -469,3 +469,29 @@ Then, each subsequent class will inherit these methods and then define class spe
       - etc
    - Then give these classes to model groups so that they can add whatever else / other functionality to the classes
 </details>
+
+
+<details>
+<summary>3/21/19 Team Meeting</summary>
+- Discuss how we want to divide giving other database group feedback
+- Create our plan of action on how we want to act on our feedback
+   - Talk to Prof. Fisher and figure out exactly how this DBAdaptor works. 
+      - Do we only need one database adapter?
+   - Look over tables and see how we can synthesize some of them:
+      - Can we combine any tables?
+      - What are some fields that are unnecessary?
+- Discuss what was incorrect about our ER diagram
+- Try to get a final idea of what the exact objects in our system are
+   - 1. Develop our general schema
+   - 2. Present it to the model teams
+   - 3. Make concessions and alterations as need be
+   - 4. Present them with our adapter idea
+   - 5. Gather feedback
+   - 6. Then we can start implementation
+
+
+
+
+
+
+</details>

@@ -39,7 +39,7 @@ https://drive.google.com/open?id=1q82kSfEKl-zjKLSf9yZMShepdhHuZpr2
     <li>Team Meeting @1PM on Discord
      <ul>
       <li>Review and discuss High Level Design draft</li>
-      <li>Resolve possible discrepancy in the comment sponsored-item insertion user story
+      <li>Resolve possible discrepancy in the comment sponsored-item insertion user story</li>
       <li>Gather a better response for our database needs</li>
       <li>Discuss responsibility grey areas and how to deal with them in HLD draft</li>
      </ul>
@@ -88,14 +88,16 @@ https://drive.google.com/open?id=1q82kSfEKl-zjKLSf9yZMShepdhHuZpr2
   </td>
  </tr>
  <tr>
-  <td>March 21st, 2019</td>
+  <td>March 21th, 2019</td>
   <td>
-   <li>Team Meeting
-    <ul>
-     <li>Review Other Teams HLD</li>
-     <li>Decide HLD Revision Plan</li>
-    </ul>
-   </li>
+   <ul>
+    <li>Team Meeting 
+     <ul>
+      <li>Review Other Team's HLD</li>
+      <li>Decide HLD Revision Plan</li>
+     </ul>
+    </li>
+   </ul>
   </td>
  </tr>
 </table>

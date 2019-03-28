@@ -100,5 +100,21 @@ https://drive.google.com/open?id=1q82kSfEKl-zjKLSf9yZMShepdhHuZpr2
    </ul>
   </td>
  </tr>
+ <tr>
+  <td>March28th, 2019</td>
+  <td>
+   <ul>
+    <li>Team Meeting
+     <ul>
+      <li>Finish up our HLD</li>
+      <li>Oh god, what now?!? (Low Level Design)</li>
+      <li>Navigating the environment we're developing in</li>
+      <li>Getting method and class stubs up on GitHub</li>
+      <li>Who wants to program, who wants to do those other things that there are to do whatever they are...</li>
+     </ul>
+    </li>
+   </ul>
+  </td>
+ </tr>
 </table>
 </details>

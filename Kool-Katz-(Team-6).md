@@ -111,6 +111,7 @@ https://drive.google.com/open?id=1q82kSfEKl-zjKLSf9yZMShepdhHuZpr2
       <li>Navigating the environment we're developing in</li>
       <li>Getting method and class stubs up on GitHub</li>
       <li>Who wants to program, who wants to do those other things that there are to do whatever they are...</li>
+      <li>MOST IMPORTANT!!!:Everyone choose a color</li>
      </ul>
     </li>
    </ul>

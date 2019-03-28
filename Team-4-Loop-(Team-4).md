@@ -498,7 +498,7 @@ Then, each subsequent class will inherit these methods and then define class spe
 </details>
 
 <details>
-<summary>3/21/19 Team Meeting</summary>
+<summary>3/28/19 Team Meeting</summary>
 
 - Discuss how we want to finish our HLD docs due tonight 
    - Who is going to do what

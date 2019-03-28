@@ -496,3 +496,27 @@ Then, each subsequent class will inherit these methods and then define class spe
 
 
 </details>
+
+<details>
+<summary>3/21/19 Team Meeting</summary>
+
+- Discuss how we want to finish our HLD docs due tonight 
+   - Who is going to do what
+   - What else do we need to add
+   - Is there anything we can get rid of?
+- Talk to Fisher about the breadth of our DBAdaptor
+   - Do we just need to provide functions like: get_member(), set, remove or do we also need to have specific methods like get_email(), etc. 
+      - I feel like if we return a db object with all the associated attributes then the backend teams can write those methods themselves.
+- Figure out how we are going to break down workload now that LLD and actually programming is approaching
+   - Who is going to do the main programming?
+   - Who is going to create the database tables?
+   - What other work is going to need to be done?
+      - We need jobs for everyone. I don't think we are gonna need 3 people programming and 2 people creating and maintaining DB tables. It's probably more like two people programming, one person creating and maintaining tables, and then two other people doing what? We need to figure that out. 
+
+
+
+
+
+
+
+</details>

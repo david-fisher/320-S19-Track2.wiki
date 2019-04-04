@@ -120,5 +120,26 @@ https://drive.google.com/open?id=1bAse6rvmzS50ERq-4GjL08HB2AW9cUsC9l4D_i08CLI
    </ul>
   </td>
  </tr>
+ <tr>
+  <td>April 4th, 2019</td>
+  <td>
+   <ul>
+    <li>Team Meeting
+     <ul>
+      <li>Low Level Design
+       <ul>
+        <li>public and private API</li>
+        <li>unit, integration, and acceptance tests plan</li>
+       </ul>
+      </li>
+      <li>Who works on what?</li>
+      <li>HLD Issues?</li>
+      <li>Git Q's</li>
+      <li>Set-up stubs</li>
+     </ul>
+    </li>
+   </ul>
+  </td>
+ </tr>
 </table>
 </details>

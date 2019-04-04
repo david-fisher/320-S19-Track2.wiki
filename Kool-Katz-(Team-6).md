@@ -22,6 +22,9 @@ bcianciola@umass.edu
 ## User Stories
 https://drive.google.com/open?id=1q82kSfEKl-zjKLSf9yZMShepdhHuZpr2
 
+## High Level Design
+https://drive.google.com/open?id=1bAse6rvmzS50ERq-4GjL08HB2AW9cUsC9l4D_i08CLI
+
 ## Administrative
 
 <details>

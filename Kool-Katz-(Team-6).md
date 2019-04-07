@@ -151,5 +151,21 @@ https://drive.google.com/open?id=1bAse6rvmzS50ERq-4GjL08HB2AW9cUsC9l4D_i08CLI
    </ul>
   </td>
  </tr>
+ <tr>
+  <td>April 6th, 2019</td>
+  <td>
+   <ul>
+    <li>Finish LLD</li>
+   </ul>
+  </td>
+ </tr>
+ <tr>
+  <td>April 7th, 2019</td>
+  <td>
+   <ul>
+    <li>Finish LLD Presentation Slides</li>
+   </ul>
+  </td>
+ </tr>
 </table>
 </details>

@@ -159,5 +159,22 @@ https://drive.google.com/open?id=1bAse6rvmzS50ERq-4GjL08HB2AW9cUsC9l4D_i08CLI
    </ul>
   </td>
  </tr>
+ <tr>
+  <td>April 13th, 2019</td>
+  <td>
+   <ul>
+    <li>Submit any final feedback for Bits Please by midnight.</li>
+   </ul>
+  </td>
+ </tr>
+ <tr>
+  <td>April 25th, 2019</td>
+  <td>
+   <ul>
+    <li>LLD Final Draft Due</li>
+    <li>Team Member Evaluations Due</li>
+   </ul>
+  </td>
+ </tr>
 </table>
 </details>

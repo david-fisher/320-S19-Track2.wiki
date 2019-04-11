@@ -242,3 +242,7 @@ https://docs.google.com/drawings/d/1r8tXmrPb9B0ixq3GdAl3n4Fz26DM9N3pHodoWpZvzVM/
   * Stripe for credit card processing
 
 </details>
+
+# Class Diagram 
+
+https://docs.google.com/drawings/d/1iMNo5b8HWAfPFby2h1ZlJ5zOA4G-OeVERdbmjsZUzxY/edit

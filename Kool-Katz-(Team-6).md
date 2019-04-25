@@ -173,6 +173,21 @@ https://drive.google.com/open?id=1bAse6rvmzS50ERq-4GjL08HB2AW9cUsC9l4D_i08CLI
    <ul>
     <li>LLD Final Draft Due</li>
     <li>Team Member Evaluations Due</li>
+    <li>Team Meeting
+     <ul>
+      <li>We aren't an island, so we'll be sending representatives to meet with other groups.
+       <ul>
+        <li>Meet with Torch Jugglers</li>
+        <li>Meet with 4 Loop</li>
+        <li>Meet with Delta</li>
+       </ul>
+      </li>
+      <li>Change LLD to reflect our current code-base.</li>
+      <li>Add to LLD tests to cover all equivalence classes of inputs/outputs.</li>
+      <li>Possibly create some sort of API documentation for use by other groups to show what we intend.</li>
+      <li>Change HLD to reflect changes in LLD (low priority)</li>
+     </ul>
+    </li>
    </ul>
   </td>
  </tr>

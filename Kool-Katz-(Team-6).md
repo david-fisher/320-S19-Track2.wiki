@@ -182,11 +182,9 @@ https://drive.google.com/open?id=1bAse6rvmzS50ERq-4GjL08HB2AW9cUsC9l4D_i08CLI
         <li>Meet with Delta</li>
        </ul>
       </li>
-      <li>Change LLD to reflect our current code-base.</li>
+      <li>Change LLD to reflect our current code-base. Also make it robust enough so that other teams can know exactly how to use it.</li>
       <li>Add to LLD tests to cover all equivalence classes of inputs/outputs.</li>
-      <li>Take vote on who we will have present at the demo (it may be cumbersome to send three people).
-      <li>Possibly create some sort of API documentation for use by other groups to show what we intend.</li>
-      <li>Change HLD to reflect changes in LLD (low priority)</li>
+      <li>Vote on who we will present during the demo (it may be cumbersome to send three people).</li>
      </ul>
     </li>
    </ul>

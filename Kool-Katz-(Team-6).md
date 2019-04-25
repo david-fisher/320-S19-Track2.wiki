@@ -184,6 +184,7 @@ https://drive.google.com/open?id=1bAse6rvmzS50ERq-4GjL08HB2AW9cUsC9l4D_i08CLI
       </li>
       <li>Change LLD to reflect our current code-base.</li>
       <li>Add to LLD tests to cover all equivalence classes of inputs/outputs.</li>
+      <li>Take vote on who we will have present at the demo (it may be cumbersome to send three people).
       <li>Possibly create some sort of API documentation for use by other groups to show what we intend.</li>
       <li>Change HLD to reflect changes in LLD (low priority)</li>
      </ul>

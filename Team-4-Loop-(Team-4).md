@@ -520,3 +520,17 @@ Then, each subsequent class will inherit these methods and then define class spe
 
 
 </details>
+
+<details>
+<summary>4/25/19 Team Meeting</summary>
+
+- Geon - Work w/ Jackson on integrating our DB implementation with overall project
+- Rest of us - Finalize document
+- "It's the final countdown"
+
+
+
+
+
+
+</details>

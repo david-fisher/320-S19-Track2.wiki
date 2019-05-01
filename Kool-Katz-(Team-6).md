@@ -25,6 +25,9 @@ https://drive.google.com/open?id=1q82kSfEKl-zjKLSf9yZMShepdhHuZpr2
 ## High Level Design
 https://drive.google.com/open?id=1bAse6rvmzS50ERq-4GjL08HB2AW9cUsC9l4D_i08CLI
 
+## Low Level Design
+https://docs.google.com/document/d/1_bEQilyxyIttyjO5eaGgzeS4hWOR6wUVnd8aFpklrLE/edit?usp=sharing
+
 ## Administrative
 
 <details>
